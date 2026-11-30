@@ -22,7 +22,7 @@
 
 ### 🦴 I have bad social anxiety, I won't respond to you if I'm alone.
 
-### I like homestuck. I hate beyond canon and disregard it completely (the art is pretty though) No part of it is canon to me 👍
+wahooo
 ------
 
 ![addisons2](2.gif)
